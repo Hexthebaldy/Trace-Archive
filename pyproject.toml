@@ -1,0 +1,27 @@
+[project]
+name = "trace-archive"
+version = "0.1.0"
+description = "SWE Agent experience library MVP with MySQL and MCP-style tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0",
+  "uvicorn>=0.35.0",
+  "sqlalchemy>=2.0.36",
+  "pymysql>=1.1.1",
+  "pydantic-settings>=2.7.0",
+  "numpy>=2.2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.4"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
